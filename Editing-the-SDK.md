@@ -1,6 +1,3 @@
-In order to make changes to the MyMICDS SDK, which is used as a wrapper for the MyMICDS API, you need to first clone the repository on your system.
-
-You can make your changes to the SDK, however, you won't be able to test them until you do the following: 
 
 Go to the SDK repository and run `npm link`
 
