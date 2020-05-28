@@ -2,8 +2,8 @@ The MyMICDS-SDK repository is a wrapper for the MyMICDS API. It allows for flexi
 
 ### MyMICDS Documentation:
 - #### [`MyMICDS-v2`](https://github.com/MyMICDS/MyMICDS-SDK/wiki)
-- #### [`MyMICDS-v2-Angular`](https://github.com/MyMICDS/MyMICDS-v2-Angular/wiki) (You Are Here)
-- #### [`MyMICDS-SDK`](https://github.com/MyMICDS/MyMICDS-v2/wiki) 
+- #### [`MyMICDS-v2-Angular`](https://github.com/MyMICDS/MyMICDS-v2-Angular/wiki) 
+- #### [`MyMICDS-SDK`](https://github.com/MyMICDS/MyMICDS-v2/wiki) (You Are Here)
 
 ### Table of Contents
 - #### [Structure]()
