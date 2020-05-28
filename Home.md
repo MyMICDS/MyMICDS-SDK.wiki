@@ -1,3 +1,10 @@
 The MyMICDS-SDK repository is a wrapper for the MyMICDS API. It allows for flexibility in making changes to the API, and connecting it do the Angular front-end. 
 
-If you would like to make changes to the SDK and test those changes, go [here](./Editing-the-SDK)
+### MyMICDS Documentation:
+- #### [`MyMICDS-v2`](https://github.com/MyMICDS/MyMICDS-SDK/wiki)
+- #### [`MyMICDS-v2-Angular`](https://github.com/MyMICDS/MyMICDS-v2-Angular/wiki) (You Are Here)
+- #### [`MyMICDS-SDK`](https://github.com/MyMICDS/MyMICDS-v2/wiki) 
+
+### Table of Contents
+- #### [Structure]()
+- #### [Editing The SDK](./Editing-the-SDK)
