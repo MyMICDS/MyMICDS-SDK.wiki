@@ -1,5 +1,5 @@
 
-Go to the SDK repository and run `npm link`
+Go to the SDK repository and run `npm run ts` and `npm link`. (every time you make a change to the SDK, you have to recompile using `npm run ts`)
 
 Go to the `MyMICDS-v2-Angular` Repository and run `npm link @mymicds/sdk`
 
